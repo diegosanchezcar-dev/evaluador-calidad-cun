@@ -1,0 +1,8 @@
+Guion video (máx 5 minutos)
+0:00-0:20 - Introducción: Presentación del autor y objetivo del video.
+0:20-1:10 - ¿Qué es la calidad de software? Importancia en entornos educativos.
+1:10-2:10 - Componentes del proyecto: normas, modelos, estándares, código y pruebas.
+2:10-3:10 - Modelo de evaluación: explicación de métricas y fórmula.
+3:10-4:00 - Ejemplo práctico: resultados del 'SENA SofiaPlus' y su interpretación.
+4:00-4:40 - Conclusiones y recomendaciones.
+4:40-5:00 - Cierre y llamado a la implementación.

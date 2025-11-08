@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Evaluador de Calidad de Software — Proyecto CUN</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center" href="#">
+      <img src="assets/cun_logo.svg" alt="CUN" height="42" style="margin-right:10px">
+      <div class="brand-text">
+        <div class="h6 mb-0">Evaluador de Calidad de Software</div>
+        <small class="text-muted">Proyecto CUN — Diego Sánchez Carreño</small>
+      </div>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMain">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active" href="#inicio">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contexto">Contexto Educativo</a></li>
+        <li class="nav-item"><a class="nav-link" href="#componentes">Componentes</a></li>
+        <li class="nav-item"><a class="nav-link" href="#beneficios">Beneficios</a></li>
+        <li class="nav-item"><a class="nav-link" href="#evaluacion">Evaluación</a></li>
+        <li class="nav-item"><a class="nav-link" href="#conclusiones">Conclusiones</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<header class="hero bg-light py-5">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-lg-7">
+        <h1 class="display-6">Evaluador de Calidad de Software — Proyecto CUN</h1>
+        <p class="lead text-muted">Aplicación que explica la calidad de software, contextualiza su uso en proyectos educativos y permite evaluar un sistema real (SENA SofiaPlus) mediante un modelo cuantitativo propio.</p>
+        <a href="#evaluacion" class="btn btn-primary btn-lg">Ir a evaluación</a>
+      </div>
+      <div class="col-lg-5 text-end">
+        <img src="assets/illustration.svg" alt="Ilustración" style="max-width:320px">
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="container my-5">
+  <!-- Inicio -->
+  <section id="inicio" class="mb-5">
+    <div class="card p-4">
+      <h3>¿Qué es la calidad de software?</h3>
+      <p>La calidad de software es el grado en el que un producto satisface requisitos y expectativas del usuario, incluyendo atributos como usabilidad, fiabilidad, eficiencia, mantenibilidad y seguridad. En entornos educativos, garantiza una experiencia de aprendizaje segura, accesible y eficiente.</p>
+    </div>
+  </section>
+
+  <!-- Contexto -->
+  <section id="contexto" class="mb-5">
+    <div class="card p-4">
+      <h3>Contextualización para proyectos educativos</h3>
+      <p>En proyectos educativos (plataformas de aprendizaje, sistemas de gestión académica, evaluaciones online), la calidad del software impacta directamente en la continuidad del proceso pedagógico. Un sistema con mala usabilidad o caídas frecuentes afecta la experiencia del estudiante y la operatividad institucional.</p>
+      <ul>
+        <li>Accesibilidad para todos los estudiantes.</li>
+        <li>Disponibilidad en horarios de matrícula y evaluación.</li>
+        <li>Protección de datos y privacidad.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Componentes -->
+  <section id="componentes" class="mb-5">
+    <div class="card p-4">
+      <h3>Componentes de la calidad</h3>
+      <div class="row gy-3">
+        <div class="col-md-6">
+          <h5>Normas</h5>
+          <p>ISO/IEC 25010 (modelo de calidad), ISO/IEC 12207 (procesos de ciclo de vida), ISO 9001 (gestión de calidad).</p>
+        </div>
+        <div class="col-md-6">
+          <h5>Modelos</h5>
+          <p>CMMI (madurez de procesos), McCall y Boehm (modelos de atributos y métricas).</p>
+        </div>
+        <div class="col-md-6">
+          <h5>Estándares</h5>
+          <p>IEEE 829 (documentación de pruebas), IEEE 1028 (revisiones de código).</p>
+        </div>
+        <div class="col-md-6">
+          <h5>Código y programación</h5>
+          <p>Buenas prácticas: control de versiones, revisiones de código, estándares de codificación y pruebas unitarias.</p>
+        </div>
+        <div class="col-md-6">
+          <h5>Pruebas y evaluación</h5>
+          <p>Pruebas funcionales, de rendimiento, usabilidad y seguridad. Registro de resultados cuantitativos.</p>
+        </div>
+        <div class="col-md-6">
+          <h5>Conclusiones y recomendaciones</h5>
+          <p>Resumen de hallazgos y acciones propuestas para mejorar la calidad.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Beneficios -->
+  <section id="beneficios" class="mb-5">
+    <div class="card p-4">
+      <h3>Beneficios de aplicar buenas prácticas</h3>
+      <ul>
+        <li>Reducción de errores y fallos en producción.</li>
+        <li>Menores costos de mantenimiento.</li>
+        <li>Mejor experiencia del usuario y satisfacción estudiantil.</li>
+        <li>Mayor seguridad y protección de datos.</li>
+        <li>Facilidad para escalar y actualizar el sistema.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Evaluacion (dashboard) -->
+  <section id="evaluacion" class="mb-5">
+    <div class="card p-4">
+      <h3>Evaluación — Modelo cuantitativo propio</h3>
+      <p>Dimensiones evaluadas: <strong>Usabilidad (40%)</strong>, <strong>Rendimiento (30%)</strong>, <strong>Fiabilidad (30%)</strong>. Ingrese pruebas reales para obtener la calificación (0–5).</p>
+      <div class="row">
+        <div class="col-lg-4">
+          <form id="evalForm" class="mb-3">
+            <div class="mb-3">
+              <label class="form-label">Tiempo de usabilidad (segundos) — promedio</label>
+              <input type="number" class="form-control" id="timeUsability" min="0" value="105" required>
+              <div class="form-text">Ej: tiempo promedio en inscribirse a un curso.</div>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Puntaje PageSpeed (0-100)</label>
+              <input type="number" class="form-control" id="pageSpeed" min="0" max="100" value="65" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Enlaces rotos encontrados (de 50 clics)</label>
+              <input type="number" class="form-control" id="brokenLinks" min="0" max="50" value="1" required>
+            </div>
+            <div class="d-grid gap-2">
+              <button class="btn btn-primary" type="submit">Evaluar</button>
+              <button class="btn btn-outline-secondary" type="button" id="resetBtn">Limpiar</button>
+            </div>
+          </form>
+
+          <div class="mt-3">
+            <h6>Leyenda de puntuación</h6>
+            <ul class="small text-muted">
+              <li>Usabilidad: &lt;60s=5, 60–90=4, 90–120=3, 120–180=2, &gt;180=1</li>
+              <li>Rendimiento: 90–100=5, 70–89=4, 50–69=3, 30–49=2, &lt;30=1</li>
+              <li>Fiabilidad: 0=5, 1=4, 2=3, 3–4=2, ≥5=1</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="col-lg-8">
+          <div class="card p-3 mb-3">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <h5 class="mb-0">Resultados</h5>
+              <div id="statusBadge"></div>
+            </div>
+            <div class="row">
+              <div class="col-md-6">
+                <ul class="list-group">
+                  <li class="list-group-item">Usabilidad: <span id="uScore">-</span></li>
+                  <li class="list-group-item">Rendimiento: <span id="rScore">-</span></li>
+                  <li class="list-group-item">Fiabilidad: <span id="mScore">-</span></li>
+                  <li class="list-group-item">Nota final: <strong id="finalScore">-</strong></li>
+                </ul>
+              </div>
+              <div class="col-md-6">
+                <canvas id="barChart" height="220"></canvas>
+              </div>
+            </div>
+            <div id="recommendations" class="mt-3"></div>
+          </div>
+
+          <div class="card p-3">
+            <h6>Historial de evaluaciones</h6>
+            <table class="table table-sm" id="historyTable">
+              <thead><tr><th>#</th><th>Usab</th><th>Rend</th><th>Fiab</th><th>Final</th></tr></thead>
+              <tbody></tbody>
+            </table>
+            <div class="small text-muted">Guardado localmente (localStorage).</div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Conclusiones -->
+  <section id="conclusiones" class="mb-5">
+    <div class="card p-4">
+      <h3>Conclusiones y recomendaciones</h3>
+      <p>Aplicar el modelo y las buenas prácticas permite identificar áreas de mejora (usabilidad y rendimiento) y garantizar una experiencia de calidad para los estudiantes. Se recomienda plan de mejora, pruebas continuas y seguimiento de métricas.</p>
+      <ul>
+        <li>Automatizar pruebas de rendimiento y monitoreo.</li>
+        <li>Realizar pruebas de usabilidad con usuarios reales.</li>
+        <li>Documentar procesos y seguir estándares ISO/IEEE.</li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer class="bg-white text-center py-3 text-muted border-top">
+  © 2025 — Diego Sánchez Carreño — Corporación Unificada Nacional de Educación Superior — CUN
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
